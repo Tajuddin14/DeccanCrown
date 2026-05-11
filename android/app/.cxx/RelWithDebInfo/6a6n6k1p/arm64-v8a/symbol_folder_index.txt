@@ -1,0 +1,1 @@
+C:\Users\tajus\auth_test\build\app\intermediates\cxx\RelWithDebInfo\6a6n6k1p\obj\arm64-v8a

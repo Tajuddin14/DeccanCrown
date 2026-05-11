@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1083522898729",
+    "project_id": "deccancrown-7183c",
+    "storage_bucket": "deccancrown-7183c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083522898729:android:a0d095826e63f37945b538",
+        "android_client_info": {
+          "package_name": "com.example.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYSwOWnO5H_gq08b1EHrjBo00qJpSIIXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083522898729:android:d6c5a2822166509645b538",
+        "android_client_info": {
+          "package_name": "com.example.auth_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYSwOWnO5H_gq08b1EHrjBo00qJpSIIXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083522898729:android:1bd1bcb49840e2b345b538",
+        "android_client_info": {
+          "package_name": "com.example.productuploads"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYSwOWnO5H_gq08b1EHrjBo00qJpSIIXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

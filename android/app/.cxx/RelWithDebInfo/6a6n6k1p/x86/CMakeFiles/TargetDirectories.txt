@@ -1,0 +1,2 @@
+C:/Users/tajus/auth_test/android/app/.cxx/RelWithDebInfo/6a6n6k1p/x86/CMakeFiles/edit_cache.dir
+C:/Users/tajus/auth_test/android/app/.cxx/RelWithDebInfo/6a6n6k1p/x86/CMakeFiles/rebuild_cache.dir

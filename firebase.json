@@ -1,0 +1,28 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "deccancrown-7183c",
+          "appId": "1:1083522898729:android:d6c5a2822166509645b538",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "deccancrown-7183c",
+          "configurations": {
+            "android": "1:1083522898729:android:d6c5a2822166509645b538",
+            "ios": "1:1083522898729:ios:729689a0e0a329d145b538",
+            "macos": "1:1083522898729:ios:729689a0e0a329d145b538",
+            "web": "1:1083522898729:web:fe7566396899346e45b538",
+            "windows": "1:1083522898729:web:df6bcf44fec486b445b538"
+          }
+        }
+      }
+    }
+  }
+}
